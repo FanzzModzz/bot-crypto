@@ -1,0 +1,22 @@
+{
+  "name": "indodax-crypto-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot pantau harga crypto Indodax (IDR)",
+  "main": "indodax_bot.js",
+  "scripts": {
+    "start": "node indodax_bot.js",
+    "dev": "nodemon indodax_bot.js"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "node-telegram-bot-api": "^0.64.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
